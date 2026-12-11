@@ -13,6 +13,7 @@
 ```
 life/                                        хувийн private repo
 ├─ README.md                                 ✅ товч заавар
+├─ CLAUDE.md                                 ✅ Claude-д зориулсан ажлын заавар
 ├─ life.md                                   ✅ энэ файл: бүтэц, дүрэм
 │
 ├─ foundation/                               🔨 бүх түвшний үндэс
@@ -29,6 +30,7 @@ life/                                        хувийн private repo
 ├─ personal/                                 ⏳ Бие
 │  ├─ README · plan · state                  ⏳ нэгжийн загвар
 │  ├─ docs/                                  🔨 id, photo, education, cv, insurance, property
+│  ├─ rhythm/                                🔨 daily.csv, cycle.csv: хэмнэлийн оноо
 │  └─ friends.md                             ⏳ хэвтээ: нөхөд
 │
 ├─ family/                                   ⏳ Гэр
@@ -65,7 +67,7 @@ life/                                        хувийн private repo
 │  │  │     ├─ iwash/                        🔨
 │  │  │     │  ├─ README · plan · state      ⏳
 │  │  │     │  └─ repo/                      🔨 код
-│  │  │     └─ tender-bh-tuv-2026-11/        🔨 тендер
+│  │  │     └─ tender-bh-tuv-2026-11/        ✅ тендер (зогсоосон)
 │  │  │        ├─ README · plan · state      ⏳
 │  │  │        └─ docs/                      🔨 бэлтгэл, бэлэн материал
 │  │  └─ agro-mongolia/                      ⏳
@@ -75,7 +77,9 @@ life/                                        хувийн private repo
 │  │           ├─ README · plan · state      ⏳
 │  │           └─ repo/                      🔨 код
 │  └─ partners/                              ⏳ ажил олгогч, үйлчлүүлэгч, түнш (хэвтээ)
-│     └─ README.md                           ⏳
+│     ├─ README.md                           ⏳
+│     └─ upoint/                             ⏳ ажил олгогч: Senior developer, цалин
+│        └─ README · plan · state            ⏳
 │
 └─ communities/                              ⏳ нийгэмлэг, холбоо (хэвтээ)
    └─ README.md                              ⏳
@@ -157,7 +161,7 @@ life-vault/                                  ✅ Google Drive-д синк хий
 | Q | Нууц, хоёртын баримт | `life`-д, git-ээс хасна, Google Drive-д нөөц | ✅ |
 | Р | Skill-үүд | `skills/`-д, онолоос дахин зурна | ✅ |
 | С | iwash | Юнифайд мүвментийн төсөл, `github.com/Unified-Movement/iwash` | ✅ |
+| Б | plan-д 7 хоногийн шат нэмэх | Тийм: жил → 7 хоног → өдөр (`life-rhythm.md` §4) | ✅ |
 | А | НЭГХЭМ plan-ийн "?" алхмууд | Санал: тусад нь ярилцах | ⏳ |
-| Б | plan-д 7 хоногийн шат нэмэх | Санал: 1 жил → 7 хоног → 1 өдөр | ⏳ |
 | Г | dev-team-ийн агентын тоо | Санал: 3-аас эхэлж 6 болгох | ⏳ |
-| Н | Өдөр тутмын todo хаана | Санал: Notion эсвэл апп → ЦОГ | ⏳ |
+| Н | Өдрийн оноо, эргэц хаана | Claude project-ийн онлайн CSV (inbox) → Mac холбогдоход `personal/rhythm/*.csv` руу. Сануулга: Claude scheduled task, өглөө, орой | ✅ |
