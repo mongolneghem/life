@@ -1,0 +1,20 @@
+# Код repo-нууд: компанийн repo-д хадгалагдана (life.md дүрэм 9)
+**/repo/
+
+# Хоёртын болон нууц баримт: Google Drive-д нөөцлөнө
+*.pdf
+*.docx
+*.xlsx
+*.xls
+*.png
+*.jpg
+*.jpeg
+.env
+.env.*
+
+.DS_Store
+node_modules/
+*.zip
+*.JPG
+*.PNG
+*.doc
