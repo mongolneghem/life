@@ -47,6 +47,7 @@ life/                                        хувийн private repo
 │  │  ├─ company-model.md                    ⏳ хууль эрх зүйн үндэс, бүтцийн дүрэм, agentic загвар
 │  │  ├─ agent-template.md                   ⏳ агентын файлын загвар
 │  │  ├─ orchestrator-agent.md               ⏳ ажил хуваарилах, PM
+│  │  ├─ team-styles.md                      🔨 багийн хэв маяг: DISC → онолын нүд
 │  │  └─ departments/
 │  │     ├─ admin/                           ⏳ захиргаа, HR
 │  │     │  ├─ admin-team.md                 ⏳ хуульч, нягтлан, HR агентууд
