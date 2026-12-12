@@ -208,7 +208,7 @@ life-vault/                                  ✅ Google Drive-д синк хий
 | Q | Нууц, хоёртын баримт | `life`-д, git-ээс хасна, Google Drive-д нөөц | ✅ |
 | Р | Skill-үүд | `skills/`-д, онолоос дахин зурна | ✅ |
 | С | iwash | Юнифайд мүвментийн төсөл, `github.com/Unified-Movement/iwash` | ✅ |
-| Б | plan-д 7 хоногийн шат нэмэх | Тийм: жил → 7 хоног → өдөр (`life-rhythm.md` §4) | ✅ |
+| Б | plan-д 7 хоногийн шат нэмэх | Тийм: жил → 7 хоног → өдөр (`life-rhythm.md` §3) | ✅ |
 | А | НЭГХЭМ plan-ийн "?" алхмууд | Санал: тусад нь ярилцах | 🔨 |
 | Г | dev-team-ийн агентын тоо | Санал: 3-аас эхэлж 6 болгох | 🔨 |
 | Н | Өдрийн оноо, эргэц хаана | Claude project-ийн онлайн CSV (inbox) → Mac холбогдоход `personal/rhythm/*.csv` руу. Сануулга: Claude scheduled task, өглөө, орой | ✅ |
