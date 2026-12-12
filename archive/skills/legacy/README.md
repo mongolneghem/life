@@ -1,5 +1,6 @@
-# claude
-personal claude skills
+# Skill#1 · dev-workflow 📦
+
+> **Төлөв:** 📦 архив · skill#2 (`skills/dev-*`) бэлэн болтол claude.ai account skill болон Claude Code-д ажиллана. Шинэ өөрчлөлтийг skill#2-д хийнэ (`skills/README.md`).
 
 ---
 
