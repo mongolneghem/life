@@ -31,14 +31,14 @@ description: "Програм хөгжүүлэлтийн Төлөвлөх нүд 
 | 7 | `db` (contract frozen-ийн дараа) | `docs/plan/db.md` | `reference/db.md` |
 | 8 | `tasks be` | `docs/tasks/be.md` | `reference/tasks-be.md` |
 
-Алхам бүрт тухайн `reference/` файлыг уншиж, асуултыг нэг удаад 1–3-аар асууна. `do it`-ийн дараа гаралтыг бичиж, DoD-оо шалгана.
+Алхам бүрт тухайн `reference/` файлыг уншиж, асуултыг нэг удаад 1–3-аар асууна. `do it`-ийн дараа гаралтыг бичиж, DoD-оо шалгана. `goal`, `arch`, `tasks fe`, `tasks be`-ийн дараа `dev-review plan`-аар тусдаа контекстод шүүлгэнэ.
 
 ## 2 · Demo-first
 
 | Давталт | Төлөвлөх | Хэрэгжүүлэх | Шалгалт |
 |---|---|---|---|
-| **1 · FE demo** | алхам 1–6 | `dev-build fe-base`, `dev-build fe` | `dev-review fe` → `dev-review contract` (freeze) |
-| **2 · BE real** | алхам 7–8 | `dev-build db`, `dev-build be` | `dev-review be` → `dev-review e2e` |
+| **1 · FE demo** | алхам 1–6, `dev-review plan` | `dev-build fe-base`, `dev-build fe` | `dev-review fe` → `dev-review contract` (freeze) |
+| **2 · BE real** | алхам 7–8, `dev-review plan` | `dev-build db`, `dev-build be` | `dev-review be` → `dev-review e2e` |
 
 Дараа нь `dev-ship stage` → `dev-ship prod` → `dev-retro`.
 

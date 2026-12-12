@@ -55,7 +55,7 @@ skills/
 |---|---|---|---|---|
 | **dev-plan** | skill#2 | Lead | Төлөвлөх: goal, brand, ux, arch, contract, db, tasks | ✏️ туршаагүй |
 | **dev-build** | skill#2 | Builder | Хэрэгжүүлэх: fe-base, fe, db, be (нэг контекст, өөрийн тест) | ✏️ туршаагүй |
-| **dev-review** | skill#2 | Reviewer | Хэрэгжүүлэх · шалгалт: fe, contract freeze, be, e2e | ✏️ туршаагүй |
+| **dev-review** | skill#2 | Reviewer | Төлөвлөх · гарах хаалга: plan · Хэрэгжүүлэх · шалгалт: fe, contract freeze, be, e2e | ✏️ туршаагүй |
 | **dev-ship** | skill#2 | Ship | Хүргэх: stage, prod runbook | ✏️ туршаагүй |
 | **dev-retro** | skill#2 | Lead | Суралцах: эргэц, сургамжийг skill-д буцаах | ✏️ туршаагүй, шинэ |
 | **dev-workflow** (`archive/skills/legacy/`) | skill#1 | Хөгжүүлэлтийн баг | spec → plan → task → impl → verify → ship | 📦 claude.ai account skill, `~/Documents/Work/claude` (Claude Code) skill#2 суутал ажиллана |
