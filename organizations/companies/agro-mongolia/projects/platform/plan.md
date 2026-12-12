@@ -1,6 +1,8 @@
-# Агро платформ · Төлөвлөгөө ⏳
+# Агро платформ · Төлөвлөгөө ⬜
 
-> **Үндэс:** `organizations/companies/agro-mongolia/projects/platform/README.md` · **Түвшин:** Үйлс
+> **Үндэс:** `organizations/companies/agro-mongolia/projects/platform/README.md` · **Түвшин:** Үйлс · **Төлөв:** ⬜ хоосон
+
+Хаашаа явах вэ: жилийн зорилго ба түүнд хүрэх үе шат.
 
 ## 1 · Жилийн зорилго
 

@@ -1,6 +1,8 @@
-# НЭГХЭМ · Төлөв ⏳
+# НЭГХЭМ · Төлөв ⬜
 
-> **Үндэс:** `organizations/companies/unified-movement/projects/negkhem/plan.md` · **Түвшин:** Үйлс
+> **Үндэс:** `organizations/companies/unified-movement/projects/negkhem/plan.md` · **Түвшин:** Үйлс · **Төлөв:** ⬜ хоосон
+
+Одоо хаана байна: одоогийн төлөв, дараагийн алхам, шийдэгдээгүй асуулт.
 
 ## 1 · Одоогийн төлөв
 

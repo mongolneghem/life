@@ -1,9 +1,22 @@
-# Агро платформ ⏳
+# Агро платформ ✏️
 
-> **Үндэс:** `organizations/companies/agro-mongolia/README.md` · **Repo:** `repo/` (github.com/Agro-mongolia/agro-mongolia) · **Түвшин:** Үйлс
+> **Үндэс:** `organizations/companies/agro-mongolia/README.md` · **Түвшин:** Үйлс · **Төлөв:** ✏️ ноорог
+
+Агро Монголиагийн төсөл.
 
 ## 1 · Хэн, юу вэ
+
+| Нэр | Утга |
+|---|---|
+| Код | `repo/`, git-ээс хасагдсан |
 
 ## 2 · Зорилго
 
 ## 3 · Бүтэц
+
+| Хэсэг | Асуулт |
+|---|---|
+| Нэгжийн загвар | Хэн, юу вэ? Хаашаа? Одоо хаана? (`life/README.md` §2) |
+| Код | `repo/` |
+
+**Эх сурвалж:** `life/README.md` §1

@@ -1,6 +1,8 @@
-# Тендер · БХ төв 2026-11 · Төлөвлөгөө ⏳
+# Тендер · БХ төв 2026-11 · Төлөвлөгөө 📦
 
-> **Үндэс:** `organizations/companies/unified-movement/projects/tender-bh-tuv-2026-11/README.md` · **Түвшин:** Үйлс
+> **Үндэс:** `organizations/companies/unified-movement/projects/tender-bh-tuv-2026-11/README.md` · **Түвшин:** Үйлс · **Төлөв:** 📦 архив
+
+Хаашаа явах вэ: жилийн зорилго ба түүнд хүрэх үе шат.
 
 ## 1 · Жилийн зорилго
 
