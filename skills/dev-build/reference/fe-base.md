@@ -9,7 +9,7 @@
 - `docs/plan/contract.md`, `docs/tasks/fe.md` (FE-01)
 
 ## Talk (кодоос өмнө)
-Нөлөөлөх файлууд, folder бүтэц, dependency жагсаалтыг харуулаад `do it` хүлээнэ.
+Нөлөөлөх файлууд, folder бүтэц, dependency жагсаалтыг харуулаад шууд үргэлжлүүлнэ (`dev-build` §2).
 
 ## Бүтэц
 ```
@@ -44,7 +44,7 @@ fe/
 - `main.tsx`: mode `real` биш бол `await worker.start({ onUnhandledRequest: 'warn' })` → дараа нь render.
 - FE `.env`-д нууц утга тавихгүй.
 
-## Do (`do it`)
+## Do
 1. Өөрчлөх файлуудын md5 (байгаа бол) → бичих → md5.
 2. Routes нь `ux.md`-ийн Screens хүснэгттэй таарна, page-ууд placeholder.
 3. Нэг жишээ entity-ээр handler + JSON + validate test.

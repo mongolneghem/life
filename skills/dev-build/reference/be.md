@@ -15,9 +15,9 @@
 3. Transaction, concurrency, idempotency хэрэгтэй юу?
 4. Алдааны кодууд (contract-ийн Errors багана)
 5. Нөлөөлөх файлууд
-→ `do it`.
+→ шийдэгдээгүй business rule байвал л асууна, бусад үед шууд үргэлжлүүлнэ.
 
-## Do (`do it`)
+## Do
 - Layer: route/controller → service (business rule) → repository (DB).
 - Request validate → contract schema. Response → contract schema-тай таарна.
 - Unit test: business rule бүр. Contract test: endpoint бүрийн хариуг schema-аар шалгана, demo JSON-ийг жишээ болгоно.

@@ -12,9 +12,9 @@
 1. Migration tool (Prisma, Knex, TypeORM, golang-migrate, mongosh script …) — arch-аас
 2. Migration-ийн дараалал, rollback (`down`) бичих үү?
 3. Seed: demo JSON-ийг шууд уу, хувиргаж уу?
-→ `do it`.
+→ хэлээд шууд үргэлжлүүлнэ.
 
-## Do (`do it`)
+## Do
 1. Migration файл бүр нэг логик өөрчлөлттэй, `up` + `down`.
 2. Index, unique constraint-уудыг migration-д.
 3. `seed` script: demo JSON → DTO→table mapping (`db.md`) → insert.

@@ -12,13 +12,15 @@
 | Багц: Би · Бүлэг · Нэгдэл × 4 багана (`products.md`) | ✏️ |
 | Үе шат 0–4, MVP · Би v0.1 (`plan.md`) | ✏️ |
 | Зах зээл, өсөлтийн загвар (`market.md`) | ✏️ таамаг шалгаагүй |
-| Код (`repo/`) | ⬜ зөвхөн README |
+| Би v0.1-ийн Plan (`repo/docs/`: goal, glossary, ux, arch + ADR, contract, tasks/fe) | 🔨 review ✓, "do it" авсан |
+| Би v0.1-ийн Build | 🔨 FE demo: FE-01 + SPIKE-01-ээс эхэлнэ |
+| Код (`repo/`) | ⬜ зөвхөн README, `docs/STATE.md` |
 
 ## 2 · Дараагийн алхам
 
 - Галсан: `products.md`, `plan.md`-г хянаж, ✅ тавих.
 - 0 дахь үе шат: 2026.12.14-нөөс Би v0.1-ийг хөгжүүлж, pre-prod дээр өөрөө турших. Хэмнэлийн CSV, сануулга түр зуур үргэлжилнэ.
-- НЭГХЭМ · Plan thread: MVP · Би v0.1-ийн dev-plan.
+- НЭГХЭМ · Build: FE-01 fe-base, SPIKE-01 (тусдаа thread). Дараа нь FE-02a… дарааллаар (`repo/docs/tasks/fe.md`).
 
 ## 3 · Шийдэгдээгүй асуулт
 

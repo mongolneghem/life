@@ -26,7 +26,7 @@
   "space": [0, 4, 8, 12, 16, 24, 32], "radius": { "sm": 4, "md": 8 } }
 ```
 
-## Do (`do it`)
+## Do
 - Figma MCP холбогдсон бол → Figma дээр style guide хуудас (өнгө, typography, button, input) үүсгэнэ.
 - Холбогдоогүй бол → `brand.md` + `tokens.json` л бичнэ.
 

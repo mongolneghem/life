@@ -14,9 +14,9 @@
 2. Ямар endpoint дуудах вэ? Contract-д байхгүй/өөр талбар хэрэгтэй юу? → **contract өөрчлөлтийн санал**
 3. Edge case: empty, loading, error, урт текст, олон мөр, permission
 4. Нөлөөлөх файлууд
-→ `do it` хүлээнэ.
+→ нэг мессежээр хэлээд шууд үргэлжлүүлнэ. Contract өөрчлөлтийг Changelog-д бичиж, хүн дараа харна.
 
-## Do (`do it`) — 4 зүйлийг хамт
+## Do — 4 зүйлийг хамт
 | # | Зүйл | Хаана |
 |---|---|---|
 | 1 | Component + story/test | `src/components/` эсвэл `src/pages/` |

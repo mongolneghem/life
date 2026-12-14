@@ -12,10 +12,10 @@
 | 3 | Endpoint бүр FE-д хэрэглэгдэж байна (хэрэглэгдээгүйг хасах уу?) |
 | 4 | FE-ийн хэрэглэж буй endpoint бүр contract-д байна (MSW handler ↔ contract) |
 | 5 | Conventions (id, date, money, pagination, error) бүх endpoint-д мөрдөгдсөн |
-| 6 | Changelog-ийн өөрчлөлтүүд хэрэглэгчээр батлагдсан |
+| 6 | Changelog-ийн өөрчлөлт бүр шалтгаантай. Бизнесийн дүрэм өөрчилсөн бол хүнээр батлагдсан |
 | 7 | Breaking эрсдэл: nullable, enum утга, нэршил |
 
-## Гаралт (`do it`-ийн дараа)
+## Гаралт (бүгд ✓ бол)
 - `docs/plan/contract.md` → `status: frozen (YYYY-MM-DD)`
 - `docs/openapi.yaml` (zod-оос гаргасан эсвэл гараар)
 - STATE: `contract: frozen`
